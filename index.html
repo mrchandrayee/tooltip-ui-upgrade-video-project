@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f5fb">
+<title>Tooltip UI Upgrade | HTML CSS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="heading">
+    <h1>UPGRADE YOUR<br>TOOLTIP UI</h1>
+    <p>HTML | CSS</p>
+  </header>
+
+  <section class="tooltip-demo" aria-label="Basic tooltip example">
+    <div class="tooltip-wrap basic-wrap">
+      <button class="basic-btn" type="button" aria-describedby="basicTooltip">Basic Tooltip</button>
+      <span class="basic-tooltip" id="basicTooltip" role="tooltip">Simple Tooltip</span>
+    </div>
+  </section>
+
+  <section class="tooltip-demo premium-demo" aria-label="Premium tooltip example">
+    <div class="tooltip-wrap premium-wrap" id="premiumWrap">
+      <div class="premium-card" id="premiumCard" role="tooltip" aria-hidden="true">
+        <div class="premium-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M13.2 2.8 5.8 13h5l-.5 8.2L18.2 11h-5.1l.1-8.2Z"/></svg>
+        </div>
+        <h2>Premium Access</h2>
+        <p class="card-description">Unlock advanced tools and faster workflow with our latest premium experience.</p>
+        <ul class="feature-list">
+          <li><span aria-hidden="true">✓</span> Faster Performance</li>
+          <li><span aria-hidden="true">✓</span> Modern Components</li>
+          <li><span aria-hidden="true">✓</span> Unlimited Access</li>
+        </ul>
+        <button class="upgrade-btn" type="button" id="upgradeBtn">Upgrade Now</button>
+      </div>
+      <button class="premium-btn" type="button" id="premiumTrigger" aria-expanded="false" aria-controls="premiumCard">
+        Premium Tooltip
+      </button>
+    </div>
+  </section>
+
+  <section class="follow-section">
+    <h2>FOLLOW FOR MORE<br>UI UPGRADES</h2>
+    <button class="follow-btn" id="followBtn" type="button">FOLLOW US</button>
+  </section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <footer>TOOLTIP INTERACTION · HTML · CSS</footer>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
